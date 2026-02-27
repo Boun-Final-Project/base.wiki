@@ -6,6 +6,8 @@ The aim of the project is the localization of odor (gas) sourcer in unknown indo
 
 ## 🧭 Milestones
 
+- [Milestone 1: Prometheus](wiki/Milestone-1:-Prometheus)
+
 ## 📚 Project Documents
 
 ## 💾 Research
