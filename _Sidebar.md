@@ -3,7 +3,7 @@
 * [GADEN Scenarios](https://github.com/Boun-Final-Project/base/wiki/Scenarios-on-GADEN)
 
 # Milestones
-* [Milestone-1 Prometheus](https://github.com/Boun-Final-Project/base/wiki/Milestone-1:-Prometheus)
+* [Milestone 1 - Prometheus](https://github.com/Boun-Final-Project/base/wiki/Milestone-1:-Prometheus)
 
 
 
