@@ -15,7 +15,7 @@ Codes for these papers can be found in this [Github repository](https://github.c
 
 They also provide **Surge cast**, **Surge Spiral** algorithms for baselines.
 
-We can run these algorithms on our scenarios by copying our scenarios in `pmfs_env` folder on the implementation. Then it is similar to running a GADEN scenario
+We can run these algorithms on our scenarios by copying our scenarios in `pmfs_env` folder on the implementation. Then it is similar to running a GADEN scenario:
 
 `ros2 launch main_simbot_launch pmfs_env scenario:=10x6_maze simulation:=sim1 method:=PMFS`
 
