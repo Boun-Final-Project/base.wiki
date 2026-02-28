@@ -23,6 +23,21 @@ We can run these algorithms on our scenarios by copying our scenarios in `pmfs_e
 
 ## Ones That Can be Run In Gaden with Small Modifications
 
+* ### [A Deep Q-Network for robotic odor/gas source localization: Modeling, measurement and comparative study](https://www.researchgate.net/publication/352769139_A_Deep_Q-Network_for_Robotic_OdorGas_Source_Localization_Modeling_Measurement_and_Comparative_Study)
+
+They provide the weights and local training code for the model in this [Github repository](https://github.com/cxxacxx/DQN_OSL) 
+
+While they transfer the model in GADEN and achieve good results, code on Github is not GADEN compatible so it needs modifications or wrapper.
+
+Also it is trained on 10x10 environments. So it is not suitable for environments.
+
+---
+
+* ### [An Exploration-Enhanced Search Algorithm for Robot Indoor Source Searching](https://ieeexplore.ieee.org/document/10665938)
+
+They provide the source code and it is tested in GADEN. The source code can be found in this [Github repository](https://github.com/mwanggh/An-Exploration-Enhanced-Search-Algorithm-for-Robot-Indoor-Source-Searching?tab=readme-ov-file)
+
+Weirdly, they provide their scenarios in Huggingface platform.
+Only downside is they provide the code in ROS, not ROS2. So we need to create a wrapper on it.
 
 
-### A Deep Q-Network for robotic odor/gas source localization: Modeling, measurement and comparative study 2021 - Measurement
