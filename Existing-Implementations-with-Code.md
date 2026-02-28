@@ -40,4 +40,21 @@ They provide the source code and it is tested in GADEN. The source code can be f
 Weirdly, they provide their scenarios in Huggingface platform.
 Only downside is they provide the code in ROS, not ROS2. So we need to create a wrapper on it.
 
+## Ones We Cannot Run On GADEN
+
+* ### [Deep Learning Based Topography Aware Gas Source Localization with Mobile Robot](https://ieeexplore.ieee.org/document/11128134)
+
+There is no simulator? I guess they train it on real data with human-in-the-loop. They also do not specify the movement method.
+[Github repository](https://github.com/CHTiansweet/Topography-aware-Gas-Source-Localization)
+
+---
+
+* ### [Towards Efficient Gas Leak Detection in Built Environments: Data-Driven Plume Modeling for Gas Sensing Robots](https://ieeexplore.ieee.org/document/10160816/)
+
+They used modified WeBots as a simulator that they provide a github link. However it is private 😢.
+
+[Github repository](https://github.com/WantingJIN/DDPM_STE_GSL)
+
+
+
 
