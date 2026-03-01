@@ -6,7 +6,7 @@
 * [Milestone 1 - Prometheus](https://github.com/Boun-Final-Project/base/wiki/Milestone-1:-Prometheus)
 
 # Research
-* [Existing Implementations with Code](https://github.com/Boun-Final-Project/base/wiki/Milestone-1:-Prometheus)
+* [Existing Implementations with Code](https://github.com/Boun-Final-Project/base/wiki/Existing-Implementations-with-Code)
 
 
 
