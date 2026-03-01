@@ -1,4 +1,4 @@
-# Milestone 0: Extensive Literature Search
+# Milestone 0: Sisyphus
 
 **Deadline:** March 3, 2026
 
