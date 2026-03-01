@@ -1,4 +1,4 @@
-# Milestone 1: Prometheus
+# Milestone 1: Scenarios for Simulations
 
 **Deadline:** March 20, 2026
 
