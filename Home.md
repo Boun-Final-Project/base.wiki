@@ -6,8 +6,8 @@ The aim of the project is the localization of odor (gas) sources in unknown indo
 
 ## 🧭 Project Plan
 * [Milestone 0: Sisyphus](https://github.com/Boun-Final-Project/base/wiki/Milestone-0:Sisyphus)
-* [Milestone 1: Prometheus](wiki/Milestone-1:Prometheus)
-* [Milestone 2: Kratos](wiki/Milestone-%E2%80%90-2:Kratos)
+* [Milestone 1: Prometheus](https://github.com/Boun-Final-Project/base/wiki/Milestone-1:-Prometheus)
+* [Milestone 2: Kratos](https://github.com/Boun-Final-Project/base/wiki/Milestone-2:-Kratos)
 ## 📚 Project Documents
 
 ## 💾 Research
