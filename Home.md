@@ -6,8 +6,10 @@ The aim of the project is the localization of odor (gas) sources in unknown indo
 
 ## 🧭 Milestones
 
-- [Milestone 1: Prometheus](wiki/Milestone-1:-Prometheus)
+* [Milestone 1: Prometheus](wiki/Milestone-1:-Prometheus)
 
 ## 📚 Project Documents
 
 ## 💾 Research
+
+* [Existing Implementations with Code](https://github.com/Boun-Final-Project/base/wiki/Existing-Implementations-with-Code)
