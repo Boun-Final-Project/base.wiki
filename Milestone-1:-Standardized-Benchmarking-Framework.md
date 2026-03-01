@@ -1,4 +1,4 @@
-# Milestone 1: Scenarios for Simulations
+# Milestone 1: Standardized Benchmarking Framework
 
 **Deadline:** March 20, 2026
 
@@ -6,6 +6,8 @@
 ## 🎯 Executive Summary
 
 The primary objective of this milestone is to establish a standardized benchmarking framework. By formalizing the GADEN simulation environments and baseline algorithms (Classical Infotaxis & RRT-Infotaxis), we provide researchers with a consistent "ground truth" to compare autonomous gas source localization (GSL) performance across different indoor topologies.
+
+We are also going to search for scenarios where current methods fail and try to improve them or build new methods to tackle the scenarios.
 
 
 ## ✅ Deliverables & Acceptance Criteria
