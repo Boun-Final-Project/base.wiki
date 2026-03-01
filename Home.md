@@ -4,7 +4,7 @@ The aim of the project is the localization of odor (gas) sources in unknown indo
 
 ## 💭 Meeting Notes
 
-## 🧭 Milestones
+## 🧭 Project Plan
 
 * [Milestone 1: Standardized Benchmarking Framework](wiki/Milestone-1:-Standardized-Benchmarking-Framework)
 
