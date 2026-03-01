@@ -6,7 +6,7 @@ The aim of the project is the localization of odor (gas) sources in unknown indo
 
 ## 🧭 Milestones
 
-* [Milestone 1: Prometheus](wiki/Milestone-1:-Prometheus)
+* [Milestone 1: Standardized Benchmarking Framework](wiki/Milestone-1:-Standardized-Benchmarking-Framework)
 
 ## 📚 Project Documents
 
