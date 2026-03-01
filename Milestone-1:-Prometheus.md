@@ -1,4 +1,4 @@
-# Milestone 1: Standardized Benchmarking Framework
+# Milestone 1: Prometheus
 
 **Deadline:** March 20, 2026
 
