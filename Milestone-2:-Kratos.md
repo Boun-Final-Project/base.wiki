@@ -1,4 +1,4 @@
-# Milestone 2: Extending Dual Mode Planner
+# Milestone 2: Kratos
 
 **Deadline:** April 30, 2026
 
