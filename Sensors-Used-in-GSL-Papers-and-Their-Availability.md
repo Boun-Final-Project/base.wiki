@@ -16,5 +16,5 @@ Used in **MAPIRLab's** another robot, Giraff. Costs around **~3000 dollars**. Pr
 
 They are ranging from 30 dollars to 90 dollars
 
-# Gas Sensors
+# 2. Gas Sensors
 
