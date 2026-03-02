@@ -15,3 +15,6 @@ Used in **MAPIRLab's** another robot, Giraff. Costs around **~3000 dollars**. Pr
 ### 1.3 Chinese Options?
 
 They are ranging from 30 dollars to 90 dollars
+
+# Gas Sensors
+
