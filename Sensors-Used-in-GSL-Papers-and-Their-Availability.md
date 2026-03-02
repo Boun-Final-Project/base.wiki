@@ -44,6 +44,7 @@ MQ-3 | Alcohol, ethanol | 25–500 ppm | Used in ethanol plume experiments
 MQ-4 | Methane, CNG | 300–10,000 ppm | Natural gas leaks
 MQ-135 | Air quality (NH₃, NOₓ, CO₂, benzene) | Broad | Common on Arduino setups
 MQ-138 | VOCs (acetone, toluene, ethanol) | 5–500 ppm | Sometimes used in e-noses
+
 Cheaper and widely available but lower quality than Figaro. Popular in low-cost DIY robot builds
 and some recent learning-based GSL papers.
 
